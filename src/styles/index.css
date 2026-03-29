@@ -1,0 +1,39 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+html,
+body,
+#root {
+  font-family: "DAZN Oscine" !important;
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+* {
+  font-family: "DAZN Oscine" !important;
+}
+
+:root {
+  --font-sans: "DAZN Oscine", Inter, system-ui;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.app-shell {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+.app-content {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+}
